@@ -1,5 +1,5 @@
 // I added some comments to explain the code and added a clear cart button functionality
-//Jomar I. Honoridez BSIT-3C
+//Louie sabalande BSIT-3C
 /* =========================================================================
    MINI PRODUCT STORE
    ========================================================================= */
